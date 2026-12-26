@@ -1,6 +1,6 @@
 ---
 title: Calendar Setup
-permalink: /res/onlinehelp/en-US/calendar-setup.html
+permalink: /docs/en-US/calendar-setup.html
 ---
 
 # Calendar Setup

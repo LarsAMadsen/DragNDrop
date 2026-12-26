@@ -7,8 +7,8 @@
   "description": "Create and manage calendars in Business Central. View schedules by day, week, or month; create and prioritize tasks, set recurring schedules and availability, configure calendar time zones and presentation, and review audit history.",
   "privacyStatement": "",
   "EULA": "",
-  "help": "https://larsamadsen.github.io/DragNDrop/res/onlinehelp/en-US/",
-  "contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/res/onlinehelp/{0}/",
+  "help": "https://larsamadsen.github.io/DragNDrop/docs/en-US/",
+  "contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/docs/{0}/",
   "supportedLocales": [
     "en-US",
     "da-DK"

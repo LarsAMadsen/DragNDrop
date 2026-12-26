@@ -1,6 +1,6 @@
 ---
 title: Kalendere
-permalink: /res/onlinehelp/da-DK/calendar-list.html
+permalink: /docs/da-DK/calendar-list.html
 ---
 
 # Kalendere
