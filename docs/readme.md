@@ -9,8 +9,8 @@ the Markdown articles used by Business Central, and the shared browser assets.
 the locale placeholder for context-sensitive help:
 
 ```json
-"help": "https://larsamadsen.github.io/DragNDrop/docs/en-US/",
-"contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/docs/{0}/",
+"help": "https://larsamadsen.github.io/DragNDrop/en-US/",
+"contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/{0}/",
 "supportedLocales": [
   "en-US",
   "da-DK"
@@ -35,13 +35,13 @@ locale, and its Markdown front matter must define the matching permalink.
 
 ## GitHub Pages
 
-Publish the repository root so the site is available under
-`/DragNDrop/docs/`. Keep Jekyll processing enabled: it renders the
-article Markdown to the `.html` permalinks used by Business Central. Do not add
-`.nojekyll`.
+Configure GitHub Pages to publish from the repository's `docs` folder. The site
+is then available under `/DragNDrop/`. Keep Jekyll processing enabled: it
+renders the article Markdown to the `.html` permalinks used by Business Central.
+Do not add `.nojekyll`.
 
-The site-local `404.html` is a help-site error page; GitHub Pages uses a custom
-404 page only when it is placed at the root of the published site.
+`docs/404.html` is at the root of the published site and serves as its custom
+404 page.
 
 ## Local preview
 

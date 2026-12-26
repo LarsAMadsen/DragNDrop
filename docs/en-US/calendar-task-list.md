@@ -1,6 +1,6 @@
 ---
 title: Calendar Tasks
-permalink: /docs/en-US/calendar-task-list.html
+permalink: /en-US/calendar-task-list.html
 ---
 
 # Calendar Tasks

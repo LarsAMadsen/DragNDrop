@@ -1,6 +1,6 @@
 ---
 title: Kalenderopsætning
-permalink: /docs/da-DK/calendar-setup.html
+permalink: /da-DK/calendar-setup.html
 ---
 
 # Kalenderopsætning

@@ -1,6 +1,6 @@
 ---
 title: Calendar Task cues
-permalink: /docs/en-US/calendar-task-cues.html
+permalink: /en-US/calendar-task-cues.html
 ---
 
 # Calendar Task cues

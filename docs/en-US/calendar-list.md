@@ -1,6 +1,6 @@
 ---
 title: Calendars
-permalink: /docs/en-US/calendar-list.html
+permalink: /en-US/calendar-list.html
 ---
 
 # Calendars
