@@ -1,6 +1,6 @@
 ---
 title: Opgaveindikatorer
-permalink: /res/onlinehelp/da-DK/calendar-task-cues.html
+permalink: /docs/da-DK/calendar-task-cues.html
 ---
 
 # Opgaveindikatorer

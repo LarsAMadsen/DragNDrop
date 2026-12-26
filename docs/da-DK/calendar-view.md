@@ -1,6 +1,6 @@
 ---
 title: Kalendervisning
-permalink: /res/onlinehelp/da-DK/calendar-view.html
+permalink: /docs/da-DK/calendar-view.html
 ---
 
 # Kalendervisning

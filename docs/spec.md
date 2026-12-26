@@ -3,7 +3,7 @@
 ## Purpose
 
 Provide localized, page-specific help for the DragNDrop Business Central app.
-The Markdown source is stored under `res/onlinehelp`; GitHub Pages/Jekyll
+The Markdown source is stored under `docs`; GitHub Pages/Jekyll
 publishes each article to the URL referenced by the AL page object.
 
 The site also has lightweight localized landing pages. Shared JavaScript and
@@ -17,8 +17,8 @@ base URL, and the supported locales:
 
 ```json
 {
-  "help": "https://larsamadsen.github.io/DragNDrop/res/onlinehelp/en-US/",
-  "contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/res/onlinehelp/{0}/",
+  "help": "https://larsamadsen.github.io/DragNDrop/docs/en-US/",
+  "contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/docs/{0}/",
   "supportedLocales": [
     "en-US",
     "da-DK"
@@ -31,8 +31,8 @@ Business Central substitutes the user's locale for `{0}`. Each AL page sets
 base. For example, `calendar-view.html` resolves to:
 
 ```text
-https://larsamadsen.github.io/DragNDrop/res/onlinehelp/en-US/calendar-view.html
-https://larsamadsen.github.io/DragNDrop/res/onlinehelp/da-DK/calendar-view.html
+https://larsamadsen.github.io/DragNDrop/docs/en-US/calendar-view.html
+https://larsamadsen.github.io/DragNDrop/docs/da-DK/calendar-view.html
 ```
 
 The `help` manifest field is a static general/app help link; context-sensitive
@@ -58,7 +58,7 @@ locale and topic, for example:
 ```yaml
 ---
 title: Calendar View
-permalink: /res/onlinehelp/en-US/calendar-view.html
+permalink: /docs/en-US/calendar-view.html
 ---
 ```
 
@@ -68,7 +68,7 @@ Links between articles are relative `.html` links within the same locale folder.
 ## Current folder structure
 
 ```text
-res/onlinehelp/
+docs/
 ├── index.html                 # Selects the last supported locale or en-US
 ├── 404.html                   # Help-site error page
 ├── default.txt                # Optional key:value defaults for the viewer
@@ -141,7 +141,7 @@ the current product help consists of the localized articles listed above.
 ## Adding a supported locale
 
 1. Add the locale code to `app.json` `supportedLocales`.
-2. Add the exact locale folder under `res/onlinehelp/`.
+2. Add the exact locale folder under `docs/`.
 3. Add that locale's `index.html`, `IndexMD/index.md`, and `IndexMD/menu.md`.
 4. Translate every `calendar-*.md` article while keeping its topic basename and
    matching locale-specific permalink.
@@ -150,14 +150,14 @@ the current product help consists of the localized articles listed above.
 
 ## GitHub Pages and local validation
 
-Publish from the repository root so `res/onlinehelp/` is present at the
+Publish from the repository root so `docs/` is present at the
 configured URL. Keep Jekyll enabled: it converts the article Markdown into the
 `.html` routes used by `ContextSensitiveHelpPage`. A root publishing source
-also means `res/onlinehelp/404.html` is not the GitHub Pages site's global
+also means `docs/404.html` is not the GitHub Pages site's global
 custom 404 page; that page must be at the published root to serve that role.
 
 For a local landing-page preview, run `python -m http.server` from
-`res/onlinehelp`. The dynamic viewer can read source Markdown through its
+`docs`. The dynamic viewer can read source Markdown through its
 fallback. To verify Business Central article URLs locally, run a Jekyll build
 or test the published GitHub Pages site.
 

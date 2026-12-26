@@ -1,6 +1,6 @@
 ---
 title: Calendar Role Center
-permalink: /res/onlinehelp/da-DK/calendar-role-center.html
+permalink: /docs/da-DK/calendar-role-center.html
 ---
 
 # Calendar Role Center

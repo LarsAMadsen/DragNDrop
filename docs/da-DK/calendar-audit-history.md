@@ -1,6 +1,6 @@
 ---
 title: Kalenderens revisionshistorik
-permalink: /res/onlinehelp/da-DK/calendar-audit-history.html
+permalink: /docs/da-DK/calendar-audit-history.html
 ---
 
 # Kalenderens revisionshistorik

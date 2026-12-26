@@ -1,6 +1,6 @@
 ---
 title: Calendar Audit History
-permalink: /res/onlinehelp/en-US/calendar-audit-history.html
+permalink: /docs/en-US/calendar-audit-history.html
 ---
 
 # Calendar Audit History
