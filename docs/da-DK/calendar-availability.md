@@ -1,6 +1,6 @@
 ---
 title: Tilgængelighedsintervaller
-permalink: /docs/da-DK/calendar-availability.html
+permalink: /da-DK/calendar-availability.html
 ---
 
 # Tilgængelighedsintervaller

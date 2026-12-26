@@ -1,6 +1,6 @@
 ---
 title: Calendar View
-permalink: /docs/en-US/calendar-view.html
+permalink: /en-US/calendar-view.html
 ---
 
 # Calendar View

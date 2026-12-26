@@ -1,6 +1,6 @@
 ---
 title: Kalenderopgaver
-permalink: /docs/da-DK/calendar-task-list.html
+permalink: /da-DK/calendar-task-list.html
 ---
 
 # Kalenderopgaver

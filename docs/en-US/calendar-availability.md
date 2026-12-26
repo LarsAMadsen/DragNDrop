@@ -1,6 +1,6 @@
 ---
 title: Availability intervals
-permalink: /docs/en-US/calendar-availability.html
+permalink: /en-US/calendar-availability.html
 ---
 
 # Availability intervals

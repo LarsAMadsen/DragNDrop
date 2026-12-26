@@ -17,8 +17,8 @@ base URL, and the supported locales:
 
 ```json
 {
-  "help": "https://larsamadsen.github.io/DragNDrop/docs/en-US/",
-  "contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/docs/{0}/",
+  "help": "https://larsamadsen.github.io/DragNDrop/en-US/",
+  "contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/{0}/",
   "supportedLocales": [
     "en-US",
     "da-DK"
@@ -31,8 +31,8 @@ Business Central substitutes the user's locale for `{0}`. Each AL page sets
 base. For example, `calendar-view.html` resolves to:
 
 ```text
-https://larsamadsen.github.io/DragNDrop/docs/en-US/calendar-view.html
-https://larsamadsen.github.io/DragNDrop/docs/da-DK/calendar-view.html
+https://larsamadsen.github.io/DragNDrop/en-US/calendar-view.html
+https://larsamadsen.github.io/DragNDrop/da-DK/calendar-view.html
 ```
 
 The `help` manifest field is a static general/app help link; context-sensitive
@@ -58,7 +58,7 @@ locale and topic, for example:
 ```yaml
 ---
 title: Calendar View
-permalink: /docs/en-US/calendar-view.html
+permalink: /en-US/calendar-view.html
 ---
 ```
 
@@ -150,11 +150,11 @@ the current product help consists of the localized articles listed above.
 
 ## GitHub Pages and local validation
 
-Publish from the repository root so `docs/` is present at the
-configured URL. Keep Jekyll enabled: it converts the article Markdown into the
-`.html` routes used by `ContextSensitiveHelpPage`. A root publishing source
-also means `docs/404.html` is not the GitHub Pages site's global
-custom 404 page; that page must be at the published root to serve that role.
+Configure GitHub Pages to publish from the repository's `docs` folder. This
+makes its contents available at the site root. Keep Jekyll enabled: it converts
+the article Markdown into the `.html` routes used by
+`ContextSensitiveHelpPage`. `docs/404.html` is at the published root and serves
+as the site's custom 404 page.
 
 For a local landing-page preview, run `python -m http.server` from
 `docs`. The dynamic viewer can read source Markdown through its
@@ -169,4 +169,4 @@ or test the published GitHub Pages site.
 - Each topic's `permalink` matches the locale URL base and AL topic filename.
 - Relative Markdown links resolve to an article in the same locale.
 - Both landing pages load their scripts, CSS, menu, and localized content.
-- GitHub Pages is built with Jekyll and publishes from the repository root.
+- GitHub Pages is built with Jekyll and publishes from the `docs` folder.
