@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecting...</title>
+    <link rel="icon" href="dead-ant-corp-favicon.svg" type="image/svg+xml">
+    <script>
+        const supportedLanguages = ['en-US', 'da-DK'];
+        const storedLanguage = localStorage.getItem('language');
+        const languageCode = supportedLanguages.includes(storedLanguage) ? storedLanguage : 'en-US';
+        window.location.replace(languageCode + '/index.html');
+    </script>
+</head>
+
+</html>

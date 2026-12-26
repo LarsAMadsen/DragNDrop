@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 – Page Not Found</title>
+    <link rel="icon" href="dead-ant-corp-favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .error-container {
+            text-align: center;
+            padding: 60px 30px;
+        }
+
+        .error-code {
+            font-size: 6rem;
+            font-weight: bold;
+            color: #222;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .error-message {
+            font-size: 1.4rem;
+            color: #555;
+            margin: 16px 0 32px;
+        }
+
+        .error-detail {
+            color: #888;
+            margin-bottom: 32px;
+            font-size: 0.95rem;
+        }
+
+        .home-link {
+            display: inline-block;
+            background-color: black;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 28px;
+            border-radius: 4px;
+        }
+
+        .home-link:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="en-US/index.html">English</a></li>
+            <li><a href="da-DK/index.html">Dansk</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="error-container">
+            <p class="error-code">404</p>
+            <p class="error-message">Page not found</p>
+            <p class="error-detail">
+                The page <strong id="requestedUrl"></strong> does not exist.
+            </p>
+            <a class="home-link" id="homeLink" href="en-US/index.html">Go to home page</a>
+        </div>
+    </main>
+
+    <script>
+        // Vis den efterspurgte URL
+        document.getElementById('requestedUrl').textContent = window.location.pathname;
+
+        const supportedLanguages = ['en-US', 'da-DK'];
+        const gemt = localStorage.getItem('language');
+        const sprog = supportedLanguages.includes(gemt) ? gemt : 'en-US';
+        document.getElementById('homeLink').href = sprog + '/index.html';
+    </script>
+</body>
+
+</html>

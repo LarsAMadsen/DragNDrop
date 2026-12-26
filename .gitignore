@@ -1,0 +1,25 @@
+# Business Central / AL generated files
+.alpackages/
+.alcache/
+.vscode/.alpackages/
+.vscode/.alcache/
+*.app
+
+# Build output
+bin/
+obj/
+build/
+dist/
+node_modules/
+
+# Editor and operating system files
+.vs/
+.vscode-test/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak

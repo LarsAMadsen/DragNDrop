@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#111111"/>
+  <!-- Følehorn forankret inde i hovedet -->
+  <path d="M25 46 L19 54 L14 53" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 46 L45 54 L50 53" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Jordbærformet ansigt (spidsere mod toppen, bredere/rundere mod bunden ved følehornene) -->
+  <path d="M 32 11 C 41 11 49 24 49 36 C 49 46 42 50 32 50 C 22 50 15 46 15 36 C 15 24 23 11 32 11 Z" fill="#FFFFFF"/>
+  <!-- X-øjne -->
+  <path d="M22.5 31 L28 36.5 M28 31 L22.5 36.5" fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M36 31 L41.5 36.5 M41.5 31 L36 36.5" fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

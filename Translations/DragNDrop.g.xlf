@@ -1,0 +1,519 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="DragNDrop">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2373405541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Audit Entry</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 2279323338 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Action</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Action - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 2279323338 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Insert,Modify,Delete</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Action - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 193190097 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>After Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field After Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 185685238 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Before Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Before Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 3793604759 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Calendar No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 608489273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Changed At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Changed At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 485252710 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Record No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 2618029887 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Record Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 2618029887 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar,Task,Availability,Exception</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field Record Type - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 2373405541 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Audit Entry - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Availability</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 2689732911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Day</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field All Day - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 3920084379 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Available</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Available - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 3793604759 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Calendar No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 3655026307 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Day Of Week</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Day Of Week - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 3655026307 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Day Of Week - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 4240670190 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field End Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 3813694621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recurrence Interval (Weeks)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Recurrence Interval - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 2169532623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Start Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 1387747202 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Zone ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Time Zone ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 1771795884 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Valid From</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Valid From - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3845064341 - Field 2604361992 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Valid Until</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Availability - Field Valid Until - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 3373773362 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default View</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Default View - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 3373773362 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Week,Month,Day</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Default View - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 4200184881 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 124730911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Axis Labels</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Show Axis Labels - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 1242619305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Week Numbers</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Show Week Numbers - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 3632947579 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Theme</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Theme - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 3632947579 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central,Light,Dark</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Theme - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 1387747202 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Zone ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Time Zone ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 1762496954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Week Starts On</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Week Starts On - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4016428599 - Field 1762496954 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Monday,Sunday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Header - Field Week Starts On - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Recurrence Exception</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 3793604759 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Calendar No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 4069904181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancelled</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Cancelled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 3825044575 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Has Overrides</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Has Overrides - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 1922582365 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Occurrence Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Occurrence Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 575497547 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Override All Day</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override All Day - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 1791572234 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Override Allow Overlap</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override Allow Overlap - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 3787074614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Override Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 3030338865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Override End Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 2149524802 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Override End Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override End Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 1647221314 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Override Priority</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 1647221314 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Low,Normal,High,Urgent</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override Priority - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 2111572380 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Override Start Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 2832068731 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Override Start Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Override Start Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 3627141058 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Source Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 1753214751 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Source Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3476248083 - Field 1753214751 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Task,Availability</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Recurrence Exception - Field Source Type - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Task</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 2689732911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Day</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field All Day - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 621606326 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allow Overlap</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Allow Overlap - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 3793604759 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Calendar No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 2649176925 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 4240670190 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field End Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 4130293374 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Priority</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 4130293374 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Low,Normal,High,Urgent</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Priority - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 3813694621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recurrence Interval</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Recurrence Interval - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 277976400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recurrence Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Recurrence Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 277976400 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>None,Daily,Weekly,Monthly</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Recurrence Type - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 2262768834 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recurrence Until</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Recurrence Until - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 2007355178 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Series ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Series ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 474480784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 2169532623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Time</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Start Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 586699969 - Field 1387747202 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Time Zone ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Calendar Task - Field Time Zone ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2325671159 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Audit History</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Audit List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4061255787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Availability Intervals</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Availability List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1033777810 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1033777810 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1033777810 - Control 1387747202 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the time zone used for this calendar's local dates and times.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Card - Control Time Zone ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1033777810 - Control 3835534554 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Presentation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Card - Control Presentation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1033777810 - Action 3517993362 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Calendar</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Card - Action OpenCalendar - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1033777810 - Action 3683400689 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Audit History</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Card - Action ViewHistory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 906916244 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendars</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 906916244 - Action 3517993362 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Calendar</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar List - Action OpenCalendar - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 906916244 - Action 3683400689 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Audit History</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar List - Action ViewHistory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1150123567 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Role Center</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Role Center - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1150123567 - Action 975433265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Audit History</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Role Center - Action AuditHistory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1150123567 - Action 118466755 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendars</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Role Center - Action Calendars - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1150123567 - Action 2800179924 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Role Center - Action OpenCalendarTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1070112689 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Task Cues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1070112689 - Control 4079779440 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Task Cues - Control CalendarTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1070112689 - Control 2287674265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Task Cues - Control AllTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1070112689 - Control 560567273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recurring</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Task Cues - Control RecurringTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1070112689 - Control 4142504798 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Today</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Task Cues - Control TodaysTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1070112689 - Control 1314126142 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Upcoming</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Task Cues - Control UpcomingTasks - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4219340279 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Tasks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Task List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4219340279 - Action 3517993362 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Calendar</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar Task List - Action OpenCalendar - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 700722545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Calendar View - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Profile 2143485669 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar User</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Profile Calendar User - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Profile 2143485669 - Property 4111922599" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Use the calendar workspace to view calendars, availability, tasks, and audit history.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Profile Calendar User - Property ProfileDescription</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 3937334501 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar User</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet CALENDAR USER - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 898180772 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calendar Viewer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet CALENDAR VIEWER - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

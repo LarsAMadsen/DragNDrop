@@ -1,0 +1,43 @@
+{
+  "id": "0ec36451-4e80-40d2-b377-48daf60cb35f",
+  "name": "DragNDrop",
+  "publisher": "DeadAntCorp",
+  "version": "29.0.0.1",
+  "brief": "Flexible calendars and task planning",
+  "description": "Create and manage calendars in Business Central. View schedules by day, week, or month; create and prioritize tasks, set recurring schedules and availability, configure calendar time zones and presentation, and review audit history.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "https://larsamadsen.github.io/DragNDrop/res/onlinehelp/en-US/",
+  "contextSensitiveHelpUrl": "https://larsamadsen.github.io/DragNDrop/res/onlinehelp/{0}/",
+  "supportedLocales": [
+    "en-US",
+    "da-DK"
+  ],
+  "url": "",
+  "logo": "res/logo/Calender.png",
+  "dependencies": [],
+  "screenshots": [
+    "res/screenshots/calendar-week.png",
+    "res/screenshots/calendar-month.png",
+    "res/screenshots/calendar-day.png",
+    "res/screenshots/calendar-setup.png",
+    "res/screenshots/calendars-list.png"
+  ],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "18.0",
+  "features": [
+    "NoImplicitWith", "TranslationFile"
+    ]
+}
