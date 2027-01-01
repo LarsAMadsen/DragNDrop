@@ -49,6 +49,9 @@
     let selectedTask = null;
     let visibleDate = new Date();
     let view = 'Week';
+    let draggedTask = null;
+    let dragSourceDate = null;
+    let suppressTaskClickUntil = 0;
 
     const dateToIso = (date) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
     const parseIso = (value) => {
@@ -114,14 +117,107 @@
     });
     const availabilityForDate = (date) => (state?.availability || []).filter((slot) => slot.date === dateToIso(date));
     const fmtDate = (date, opts) => new Intl.DateTimeFormat(undefined, opts).format(date);
-    const eventButton = (task, compact) => {
+    const addDropTarget = (target, onDrop) => {
+        target.addEventListener('dragover', (event) => {
+            if (!draggedTask) return;
+            event.preventDefault();
+            if (event.dataTransfer) event.dataTransfer.dropEffect = 'move';
+            target.classList.add('drop-target');
+        });
+        target.addEventListener('dragleave', (event) => {
+            if (!(event.relatedTarget instanceof Node) || !target.contains(event.relatedTarget)) {
+                target.classList.remove('drop-target');
+            }
+        });
+        target.addEventListener('drop', (event) => {
+            if (!draggedTask) return;
+            event.preventDefault();
+            target.classList.remove('drop-target');
+            onDrop(event, draggedTask, dragSourceDate);
+        });
+    };
+    const moveTask = (task, sourceDateText, targetDateText, targetMinutes, asAllDay) => {
+        const sourceDate = parseIso(sourceDateText || task.startDate);
+        const targetDate = parseIso(targetDateText);
+        const originalStartDate = parseIso(task.startDate);
+        const originalEndDate = parseIso(task.endDate);
+        if (!sourceDate || !targetDate || !originalStartDate || !originalEndDate) return;
+
+        const dayOffset = Math.round((targetDate - sourceDate) / 86400000);
+        const startDate = addDays(originalStartDate, dayOffset);
+        let endDate = addDays(originalEndDate, dayOffset);
+        let startTime = String(task.startTime || '00:00').slice(0, 5);
+        let endTime = String(task.endTime || '00:00').slice(0, 5);
+        let allDay = Boolean(task.allDay);
+
+        if (targetMinutes !== null) {
+            const durationMinutes = allDay
+                ? 60
+                : Math.max(1, Math.round((originalEndDate - originalStartDate) / 86400000) * 1440 + parseTime(endTime) - parseTime(startTime));
+            const endMinutes = targetMinutes + durationMinutes;
+            startTime = minutesToTime(targetMinutes);
+            endDate = addDays(startDate, Math.floor(endMinutes / 1440));
+            endTime = minutesToTime(endMinutes % 1440);
+            allDay = false;
+        } else if (asAllDay) {
+            allDay = true;
+            startTime = '00:00';
+            endTime = '00:00';
+        }
+
+        if (dateToIso(startDate) === task.startDate &&
+            dateToIso(endDate) === task.endDate &&
+            startTime === String(task.startTime || '').slice(0, 5) &&
+            endTime === String(task.endTime || '').slice(0, 5) &&
+            allDay === Boolean(task.allDay)) return;
+
+        const payload = {
+            action: task.recurrenceType && task.recurrenceType !== 'None' ? 'updateOccurrence' : 'updateTask',
+            entryNo: task.entryNo,
+            description: task.description || '',
+            startDate: dateToIso(startDate),
+            startTime: `${startTime}:00`,
+            endDate: dateToIso(endDate),
+            endTime: `${endTime}:00`,
+            allDay,
+            priority: task.priority || 'Normal',
+            allowOverlap: Boolean(task.allowOverlap),
+            recurrenceType: task.recurrenceType || 'None',
+            recurrenceInterval: Number(task.recurrenceInterval) || 1,
+            recurrenceUntil: task.recurrenceUntil || '',
+            timeZoneId: state?.calendar?.timeZoneId || ''
+        };
+        if (payload.action === 'updateOccurrence') payload.occurrenceDate = task.occurrenceDate;
+        invoke(payload);
+    };
+    const eventButton = (task, compact, renderedDate) => {
         const button = document.createElement('button');
         button.type = 'button';
+        button.draggable = true;
         button.className = `task-chip priority-${String(task.priority || 'Normal').toLowerCase()}${compact ? ' compact' : ''}`;
         button.textContent = task.description || '(Untitled task)';
         button.title = `${task.description || 'Task'} — ${task.priority || 'Normal'}${task.allowOverlap ? ' — overlap allowed' : ''}`;
         button.setAttribute('aria-label', button.title);
-        button.addEventListener('click', () => openTask(task));
+        button.addEventListener('dragstart', (event) => {
+            draggedTask = task;
+            dragSourceDate = renderedDate || task.startDate;
+            event.dataTransfer.effectAllowed = 'move';
+            event.dataTransfer.setData('text/plain', String(task.id || task.entryNo));
+            root.classList.add('is-dragging');
+            button.classList.add('is-dragging');
+        });
+        button.addEventListener('dragend', () => {
+            root.classList.remove('is-dragging');
+            content.querySelectorAll('.drop-target').forEach((target) => target.classList.remove('drop-target'));
+            button.classList.remove('is-dragging');
+            draggedTask = null;
+            dragSourceDate = null;
+            suppressTaskClickUntil = Date.now() + 250;
+        });
+        button.addEventListener('click', () => {
+            if (Date.now() < suppressTaskClickUntil) return;
+            openTask(task);
+        });
         return button;
     };
     const renderMonth = () => {
@@ -136,13 +232,15 @@
         for (let day = new Date(range.start); day <= range.end; day = addDays(day, 1)) {
             const cell = document.createElement('section');
             cell.className = `month-day${day.getMonth() !== monthStart.getMonth() ? ' outside-month' : ''}${dateToIso(day) === dateToIso(new Date()) ? ' is-today' : ''}`;
+            cell.dataset.date = dateToIso(day);
+            addDropTarget(cell, (_event, task, sourceDate) => moveTask(task, sourceDate, cell.dataset.date, null, false));
             const head = document.createElement('div'); head.className = 'month-day-head';
             const dayNumber = document.createElement('span'); dayNumber.className = 'day-number'; dayNumber.textContent = String(day.getDate());
             head.append(dayNumber);
             if (state?.calendar?.showWeekNumbers && day.getDay() === 1) { const week = document.createElement('span'); week.className = 'week-number'; week.textContent = `W${weekNumber(day)}`; head.append(week); }
             cell.append(head);
             availabilityForDate(day).forEach((slot) => { const badge = document.createElement('span'); badge.className = `availability-badge${slot.available ? '' : ' unavailable'}`; badge.textContent = slot.allDay ? (slot.available ? 'Available' : 'Unavailable') : `${slot.startTime.slice(0, 5)}–${slot.endTime.slice(0, 5)}`; cell.append(badge); });
-            tasksForDate(day).forEach((task) => cell.append(eventButton(task, true)));
+            tasksForDate(day).forEach((task) => cell.append(eventButton(task, true, dateToIso(day))));
             cell.addEventListener('dblclick', () => openTask(null, day));
             grid.append(cell);
         }
@@ -168,7 +266,9 @@
         const allDayLabel = document.createElement('div'); allDayLabel.className = 'time-label'; allDayLabel.textContent = 'All day'; allDayRow.append(allDayLabel);
         dayDates.forEach((date) => {
             const slot = document.createElement('div'); slot.className = 'all-day-slot';
-            tasksForDate(date).filter((task) => task.allDay).forEach((task) => slot.append(eventButton(task, true)));
+            slot.dataset.date = dateToIso(date);
+            addDropTarget(slot, (_event, task, sourceDate) => moveTask(task, sourceDate, slot.dataset.date, null, true));
+            tasksForDate(date).filter((task) => task.allDay).forEach((task) => slot.append(eventButton(task, true, dateToIso(date))));
             allDayRow.append(slot);
         });
         board.append(allDayRow);
@@ -179,6 +279,11 @@
         const columns = document.createElement('div'); columns.className = 'day-columns'; columns.style.setProperty('--day-count', String(dayCount));
         dayDates.forEach((date, index) => {
             const column = document.createElement('div'); column.className = 'day-column'; column.dataset.date = dateToIso(date); column.dataset.index = String(index);
+            addDropTarget(column, (event, task, sourceDate) => {
+                const bounds = column.getBoundingClientRect();
+                const minutes = Math.min(1410, Math.max(0, Math.floor(((event.clientY - bounds.top) / bounds.height) * 1440 / 30) * 30));
+                moveTask(task, sourceDate, column.dataset.date, minutes, false);
+            });
             for (let hour = 0; hour < 24; hour++) { const line = document.createElement('div'); line.className = 'hour-line'; line.style.top = `${hour / 24 * 100}%`; column.append(line); }
             availabilityForDate(date).filter((slot) => !slot.allDay).forEach((slot) => {
                 const startMins = parseTime(slot.startTime); const endMins = parseTime(slot.endTime);
@@ -187,7 +292,7 @@
                 zone.title = slot.available ? 'Available time' : 'Unavailable time'; column.append(zone);
             });
             tasksForDate(date).filter((task) => !task.allDay).forEach((task) => {
-                const event = eventButton(task, false); event.classList.add('timed-task');
+                const event = eventButton(task, false, dateToIso(date)); event.classList.add('timed-task');
                 const startMins = parseTime(task.startTime); const endMins = parseTime(task.endTime);
                 event.style.top = `${startMins / 1440 * 100}%`; event.style.height = `${Math.max(1.7, (endMins - startMins) / 1440 * 100)}%`;
                 column.append(event);
@@ -198,6 +303,7 @@
         timeline.append(columns); board.append(timeline); content.replaceChildren(board);
     };
     const parseTime = (time) => { const match = String(time || '00:00').match(/^(\d{1,2}):(\d{2})/); return match ? Number(match[1]) * 60 + Number(match[2]) : 0; };
+    const minutesToTime = (minutes) => `${String(Math.floor(minutes / 60) % 24).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`;
     const render = () => {
         if (!state) return;
         view = state.view || view;
