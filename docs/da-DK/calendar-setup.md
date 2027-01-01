@@ -1,6 +1,8 @@
 ---
 title: Kalenderopsætning
 permalink: /da-DK/calendar-setup.html
+related_al_page: 50101, Calendar Card
+updated: 01. jan. 2027
 ---
 
 # Kalenderopsætning
@@ -18,10 +20,8 @@ Brug **Calendar Setup** til at konfigurere en kalender og dens tilgængelighed.
 
 ## Tilgængelighed og handlinger
 
-Delen **Availability Intervals** definerer tilbagevendende intervaller for ugedage og deres gyldighedsdatoer. Se [Tilgængelighedsintervaller](calendar-availability.html) for oplysninger om felterne.
+Delen **Availability Intervals** definerer tilbagevendende intervaller for ugedage og deres gyldighedsdatoer. Se [Tilgængelighedsintervaller](index.html?src=calendar-availability.md&view=article) for oplysninger om felterne.
 
 Vælg **Open Calendar** for at se planen. Vælg **Audit History** for at gennemgå ændringer for kalenderen.
 
-Se [Kalendervisning](calendar-view.html) for at oprette og administrere opgaver.
-
-_Tilknyttet AL-side: 50101, "Calendar Card"._
+Se [Kalendervisning](index.html?src=calendar-view.md&view=article) for at oprette og administrere opgaver.

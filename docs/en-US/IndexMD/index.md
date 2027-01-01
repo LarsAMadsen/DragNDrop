@@ -1,3 +1,8 @@
+---
+title: Calendar help US
+updated: 01. jan. 2027
+---
+
 # Calendar help
 
 This guide explains how to work with the calendar, tasks, availability, and audit history in the DragNDrop Business Central app.
@@ -11,13 +16,13 @@ This guide explains how to work with the calendar, tasks, availability, and audi
 
 ## Help by page
 
-- [Calendar Role Center](calendar-role-center.html)
-- [Calendars](calendar-list.html)
-- [Calendar Setup](calendar-setup.html)
-- [Calendar View](calendar-view.html)
-- [Calendar Tasks](calendar-task-list.html)
-- [Calendar Task cues](calendar-task-cues.html)
-- [Availability intervals](calendar-availability.html)
-- [Calendar Audit History](calendar-audit-history.html)
+- [Calendar Role Center](index.html?src=calendar-role-center.md&view=article)
+- [Calendars](index.html?src=calendar-list.md&view=article)
+- [Calendar Setup](index.html?src=calendar-setup.md&view=article)
+- [Calendar View](index.html?src=calendar-view.md&view=article)
+- [Calendar Tasks](index.html?src=calendar-task-list.md&view=article)
+- [Calendar Task cues](index.html?src=calendar-task-cues.md&view=article)
+- [Availability intervals](index.html?src=calendar-availability.md&view=article)
+- [Calendar Audit History](index.html?src=calendar-audit-history.md&view=article)
 
 The app's calendar pages use the configured calendar's time zone, default view, and presentation options. Task and availability changes are validated and recorded in the calendar audit history.

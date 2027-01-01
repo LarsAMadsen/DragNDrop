@@ -1,6 +1,8 @@
 ---
 title: Kalendervisning
 permalink: /da-DK/calendar-view.html
+related_al_page: 50102, Calendar View
+updated: 01. jan. 2027
 ---
 
 # Kalendervisning
@@ -25,6 +27,4 @@ Vælg en eksisterende opgave for at redigere eller slette den. For en gentagen o
 
 Appen validerer opgavens datoer, tilgængelighed og overlap med andre opgaver, når du gemmer.
 
-Se [Kalenderopsætning](calendar-setup.html) og [Tilgængelighedsintervaller](calendar-availability.html) for oplysninger om kalenderindstillinger.
-
-_Tilknyttet AL-side: 50102, "Calendar View"._
+Se [Kalenderopsætning](index.html?src=calendar-setup.md&view=article) og [Tilgængelighedsintervaller](index.html?src=calendar-availability.md&view=article) for oplysninger om kalenderindstillinger.

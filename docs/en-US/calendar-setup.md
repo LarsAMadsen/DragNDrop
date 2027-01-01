@@ -1,6 +1,8 @@
 ---
 title: Calendar Setup
 permalink: /en-US/calendar-setup.html
+related_al_page: 50101, Calendar Card
+updated: 01. jan. 2027
 ---
 
 # Calendar Setup
@@ -18,10 +20,8 @@ Use **Calendar Setup** to configure a calendar and its availability.
 
 ## Availability and actions
 
-The **Availability Intervals** part defines recurring weekday intervals and their valid dates. See [Availability intervals](calendar-availability.html) for field guidance.
+The **Availability Intervals** part defines recurring weekday intervals and their valid dates. See [Availability intervals](index.html?src=calendar-availability.md&view=article) for field guidance.
 
 Choose **Open Calendar** to view the schedule. Choose **Audit History** to inspect recorded changes for this calendar.
 
-See [Calendar View](calendar-view.html) to create and manage tasks.
-
-_Related AL page: 50101, "Calendar Card"._
+See [Calendar View](index.html?src=calendar-view.md&view=article) to create and manage tasks.

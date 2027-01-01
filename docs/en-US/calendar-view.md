@@ -1,6 +1,8 @@
 ---
 title: Calendar View
 permalink: /en-US/calendar-view.html
+related_al_page: 50102, Calendar View
+updated: 01. jan. 2027
 ---
 
 # Calendar View
@@ -25,6 +27,4 @@ Select an existing task to edit or delete it. For a recurring task, choose wheth
 
 The app validates task dates, availability, and overlapping tasks when saving.
 
-See [Calendar Setup](calendar-setup.html) and [Availability intervals](calendar-availability.html) for calendar configuration.
-
-_Related AL page: 50102, "Calendar View"._
+See [Calendar Setup](index.html?src=calendar-setup.md&view=article) and [Availability intervals](index.html?src=calendar-availability.md&view=article) for calendar configuration.
