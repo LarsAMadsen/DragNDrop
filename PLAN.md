@@ -77,7 +77,7 @@ Byg en kalender i Business Central med en JavaScript-baseret kontrol. Kalenderen
 - `app.json` angiver Business Central application 29.0.0.0 og runtime 18.0 samt object range 50100–50149.
 - AL-kildefilerne ligger under `src/`, herunder kalenderens tabeller, sider, codeunits, permission sets og profile.
 - Install-codeunits ligger samlet i `src/install/`.
-- Control add-in’et og dets browser-assets ligger samlet under `src/dradndropaddin/`: AL-objektet i mappen, JavaScript i `js/` og stylesheet i `css/`. `Scripts`- og `StyleSheets`-stierne peger på de nye placeringer.
+- Control add-in’et og dets browser-assets ligger samlet under `src/dragndropaddin/`: AL-objektet i mappen, JavaScript i `js/` og stylesheet i `css/`. `Scripts`- og `StyleSheets`-stierne peger på de nye placeringer.
 - `.gitignore` udelader genererede AL-pakker og caches, kompilerede `.app`-filer, build-output og almindelige midlertidige/editorfiler.
 - `.vscode/launch.json` peger på et OnPrem-miljø (`http://bc292`, instance `BC`) med konfigurationen `BC 29.2 (bc292)`. `Docker/CreateDocker.ps1` henter derimod aktuelt Sandbox-artifacts for version 29.2 og landekode `dk`; afklar målmiljøet før publicering.
 - Kalender, control add-in og JavaScript/CSS-assets findes nu i projektet. JSON-kontrakten og øvrige funktioner skal stadig verificeres mod implementeringsplanen.

@@ -2,8 +2,8 @@ namespace DefaultPublisher.DragNDrop;
 
 controladdin CalendarControlAddIn
 {
-    Scripts = 'src/dradndropaddin/js/calendar.js';
-    StyleSheets = 'src/dradndropaddin/css/calendar.css';
+    Scripts = 'src/dragndropaddin/js/calendar.js';
+    StyleSheets = 'src/dragndropaddin/css/calendar.css';
     RequestedHeight = 760;
     MinimumHeight = 520;
     RequestedWidth = 1200;
