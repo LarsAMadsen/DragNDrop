@@ -1,6 +1,8 @@
 ---
 title: Availability intervals
 permalink: /en-US/calendar-availability.html
+related_al_page: 50104, Calendar Availability List (ListPart)
+updated: 01. jan. 2027
 ---
 
 # Availability intervals
@@ -18,6 +20,4 @@ Availability intervals are configured in the **Availability Intervals** part of 
 
 An end date can't be earlier than the start date. For a timed interval, the end time must be later than the start time; overnight intervals aren't supported.
 
-The calendar displays availability alongside tasks. Task saves are checked against the configured intervals. See [Calendar Setup](calendar-setup.html) for the parent calendar settings.
-
-_Related AL page: 50104, "Calendar Availability List" (ListPart)._
+The calendar displays availability alongside tasks. Task saves are checked against the configured intervals. See [Calendar Setup](index.html?src=calendar-setup.md&view=article) for the parent calendar settings.

@@ -1,6 +1,8 @@
 ---
 title: Kalenderens revisionshistorik
 permalink: /da-DK/calendar-audit-history.html
+related_al_page: 50103, Calendar Audit List
+updated: 01. jan. 2027
 ---
 
 # Kalenderens revisionshistorik
@@ -15,7 +17,4 @@ Hver post kan indeholde:
 
 Åbn historikken fra Calendar Role Center for at se alle poster, eller brug **Audit History** fra en kalender for at gennemgå poster for den pågældende kalender.
 
-Se [Kalendere](calendar-list.html) for at navigere mellem kalendere.
-
-_Tilknyttet AL-side: 50103, "Calendar Audit List"._
-
+Se [Kalendere](index.html?src=calendar-list.md&view=article) for at navigere mellem kalendere.

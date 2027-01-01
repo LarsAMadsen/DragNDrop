@@ -1,3 +1,7 @@
+---
+updated: 01. jan. 2027
+---
+
 # Online help – setup
 
 The help site is in `docs`. It contains the localized landing pages,

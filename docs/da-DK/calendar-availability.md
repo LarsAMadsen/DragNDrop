@@ -1,6 +1,8 @@
 ---
 title: Tilgængelighedsintervaller
 permalink: /da-DK/calendar-availability.html
+related_al_page: 50104, Calendar Availability List (ListPart)
+updated: 01. jan. 2027
 ---
 
 # Tilgængelighedsintervaller
@@ -18,6 +20,4 @@ Tilgængelighedsintervaller konfigureres i delen **Availability Intervals** på 
 
 Slutdatoen må ikke ligge før startdatoen. For et tidsbestemt interval skal sluttidspunktet ligge efter starttidspunktet. Intervaller hen over midnat understøttes ikke.
 
-Kalenderen viser tilgængelighed sammen med opgaver. Når du gemmer en opgave, kontrolleres den i forhold til de konfigurerede intervaller. Se [Kalenderopsætning](calendar-setup.html) for indstillingerne på den overordnede kalender.
-
-_Tilknyttet AL-side: 50104, "Calendar Availability List" (ListPart)._
+Kalenderen viser tilgængelighed sammen med opgaver. Når du gemmer en opgave, kontrolleres den i forhold til de konfigurerede intervaller. Se [Kalenderopsætning](index.html?src=calendar-setup.md&view=article) for indstillingerne på den overordnede kalender.

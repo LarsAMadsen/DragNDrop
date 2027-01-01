@@ -54,6 +54,11 @@ async function fetchMarkdown(filePath) {
     throw new Error(`Could not find the file at path: ${filePath}`);
 }
 
+function renderMarkdown(markdownText) {
+    const textWithoutFrontMatter = markdownText.replace(/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/, '');
+    return marked.marked.parse(textWithoutFrontMatter);
+}
+
 // 5. Main initialisation function
 async function initPage() {
     // Save the current language so the root page and 404 can remember it
@@ -73,7 +78,7 @@ async function initPage() {
     try {
         const menuText = await fetchMarkdown((window.CONTENT_PATH || './') + 'menu.md');
         const menuContainer = document.getElementById('mainmenu');
-        menuContainer.innerHTML = marked.marked.parse(menuText);
+        menuContainer.innerHTML = renderMarkdown(menuText);
 
         // Update all menu links to carry the ?title parameter on click
         if (titleName !== '') {
@@ -98,13 +103,17 @@ async function initPage() {
     srcParam = sanitisePath(srcParam.toLowerCase());
 
     const subjectParam = getQueryParameter('subject');
+    const viewParam = getQueryParameter('view');
 
     // Build the relative file path:
+    // - If view=article → load a locale article from the locale folder
     // - If src=ToC.md and title is set → {title}/{subject}
     // - If src=ToC.md without title    → {title}/ToC.md
     // - Otherwise                      → {src}
     let filePath;
-    if (srcParam === 'toc.md' && titleName !== '') {
+    if (viewParam === 'article') {
+        filePath = (window.CONTENT_PATH || './') + '../' + srcParam;
+    } else if (srcParam === 'toc.md' && titleName !== '') {
         if (subjectParam && subjectParam.trim() !== '') {
             filePath = './' + titleName + '/' + sanitisePath(subjectParam);
         } else {
@@ -119,7 +128,7 @@ async function initPage() {
     try {
         console.log(`Fetching content from: ${filePath}`);
         const contentText = await fetchMarkdown(filePath);
-        contentContainer.innerHTML = marked.marked.parse(contentText);
+        contentContainer.innerHTML = renderMarkdown(contentText);
 
     } catch (error) {
         console.error('Error loading content:', error);

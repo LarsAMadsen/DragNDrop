@@ -1,6 +1,8 @@
 ---
 title: Calendars
 permalink: /en-US/calendar-list.html
+related_al_page: 50100, Calendar List
+updated: 01. jan. 2027
 ---
 
 # Calendars
@@ -15,6 +17,4 @@ The **Calendars** page lists the calendars available in the app. The list shows 
 
 Calendar settings control its time zone and presentation. Tasks and availability intervals belong to a calendar, so open the intended calendar before changing its schedule.
 
-See [Calendar Setup](calendar-setup.html) to configure a calendar, or [Calendar View](calendar-view.html) to use its schedule.
-
-_Related AL page: 50100, "Calendar List"._
+See [Calendar Setup](index.html?src=calendar-setup.md&view=article) to configure a calendar, or [Calendar View](index.html?src=calendar-view.md&view=article) to use its schedule.

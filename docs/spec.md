@@ -1,3 +1,7 @@
+---
+updated: 01. jan. 2027
+---
+
 # Specification – DragNDrop Online Help
 
 ## Purpose
@@ -63,7 +67,9 @@ permalink: /en-US/calendar-view.html
 ```
 
 Keep the topic filename and permalink suffix aligned with the AL property.
-Links between articles are relative `.html` links within the same locale folder.
+The `.html` permalinks remain available for Business Central context-sensitive
+help. Navigation inside the website uses the locale landing page to load the
+Markdown source through the shared renderer.
 
 ## Current folder structure
 
@@ -103,6 +109,9 @@ The root `index.html` reads the saved locale from `localStorage`. Only locales
 listed by the site (`en-US`, `da-DK`) are accepted; otherwise it opens `en-US`.
 The language landing page records the selected locale and loads shared scripts,
 styles, menu Markdown, and landing-page Markdown.
+Every Markdown file under `docs` starts with YAML front matter and an `updated`
+date formatted like `01. jan. 2027`. Before rendering Markdown, `functions.js`
+removes the front matter so metadata is not shown as page content.
 
 Each locale's `index.html` defines:
 
@@ -117,6 +126,11 @@ It also provides `nav#mainmenu` and `main#content` for the shared script.
 `functions.js` tries the source `.md` first on localhost and the Jekyll-rendered
 `.html` first on the published site, then tries the alternate extension. This
 keeps local HTTP previews and GitHub Pages from making an expected 404 request.
+Website article links use `index.html?src=<topic>.md&view=article`. The
+`view=article` route resolves the topic from the locale folder instead of
+`IndexMD`, then renders it in `main#content`. Menu and article links should use
+this route so navigation stays inside the Markdown viewer; the `.html`
+permalinks are reserved for direct Business Central help URLs.
 `default.txt` is fetched as a raw text file and is not processed as Markdown.
 
 The language menus link to the other supported locale using a relative path

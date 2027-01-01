@@ -1,6 +1,8 @@
 ---
 title: Calendar Audit History
 permalink: /en-US/calendar-audit-history.html
+related_al_page: 50103, Calendar Audit List
+updated: 01. jan. 2027
 ---
 
 # Calendar Audit History
@@ -15,6 +17,4 @@ Each entry can include:
 
 Open the history from the Calendar Role Center to review all entries, or use **Audit History** from a calendar to review entries for that calendar.
 
-See [Calendars](calendar-list.html) for calendar navigation.
-
-_Related AL page: 50103, "Calendar Audit List"._
+See [Calendars](index.html?src=calendar-list.md&view=article) for calendar navigation.

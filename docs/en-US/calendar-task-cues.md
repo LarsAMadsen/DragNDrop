@@ -1,6 +1,8 @@
 ---
 title: Calendar Task cues
 permalink: /en-US/calendar-task-cues.html
+related_al_page: 50105, Calendar Task Cues
+updated: 01. jan. 2027
 ---
 
 # Calendar Task cues
@@ -14,6 +16,4 @@ The **Calendar Tasks** cue group is part of the Calendar Role Center. It provide
 
 Select a cue to open the matching **Calendar Tasks** list. The cue counts are calculated when the Role Center part opens; reopen or refresh the page to recalculate them.
 
-See [Calendar Role Center](calendar-role-center.html) for the other Role Center actions.
-
-_Related AL page: 50105, "Calendar Task Cues"._
+See [Calendar Role Center](index.html?src=calendar-role-center.md&view=article) for the other Role Center actions.

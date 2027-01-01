@@ -1,20 +1,22 @@
 ---
-title: Calendar Role Center
+title: Kalenderrollecenter
 permalink: /da-DK/calendar-role-center.html
+related_al_page: 50108, Calendar Role Center
+updated: 01. jan. 2027
 ---
 
-# Calendar Role Center
+# Kalenderrollecenter
 
-Calendar Role Center er udgangspunktet for appens kalenderfunktioner.
+Kalenderrollecenteret er udgangspunktet for appens kalenderfunktioner.
 
 ## Opgaveindikatorer
 
-Gruppen **Calendar Tasks** giver et overblik over:
+Gruppen **Kalenderopgaver** giver et overblik over:
 
-- **All Tasks** — åbner hele opgavelisten.
-- **Today** — åbner opgaver, hvis datointerval omfatter Business Centrals arbejdsdato.
-- **Upcoming** — åbner opgaver, der starter på eller efter arbejdsdatoen.
-- **Recurring** — åbner gentagne opgaver.
+- **Alle opgaver** — åbner hele opgavelisten.
+- **I dag** — åbner opgaver, hvis datointerval omfatter Business Centrals arbejdsdato.
+- **Kommende** — åbner opgaver, der starter på eller efter arbejdsdatoen.
+- **Gentagende opgaver** — åbner gentagne opgaver.
 
 Vælg en indikator for at åbne den tilhørende opgaveliste.
 
@@ -22,11 +24,8 @@ Vælg en indikator for at åbne den tilhørende opgaveliste.
 
 Brug handlingerne på rollecenteret til at åbne:
 
-- **Calendars** for at vælge og konfigurere kalendere.
-- **Calendar Tasks** for at gennemse opgavelisten.
-- **Calendar Audit History** for at gennemgå registrerede ændringer.
+- **Kalendere** for at vælge og konfigurere kalendere.
+- **Kalenderopgaver** for at gennemse opgavelisten.
+- **Kalenderrevisionshistorik** for at gennemgå registrerede ændringer.
 
-Se [Kalendere](calendar-list.html), [Kalenderopgaver](calendar-task-list.html) og [Kalenderens revisionshistorik](calendar-audit-history.html) for flere oplysninger.
-
-_Tilknyttet AL-side: 50108, "Calendar Role Center"._
-
+Se [Kalendere](index.html?src=calendar-list.md&view=article), [Kalenderopgaver](index.html?src=calendar-task-list.md&view=article) og [Kalenderens revisionshistorik](index.html?src=calendar-audit-history.md&view=article) for flere oplysninger.
